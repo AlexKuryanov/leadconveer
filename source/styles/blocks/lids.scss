@@ -1,0 +1,71 @@
+.lids {
+  padding-top: 120px;
+  padding-bottom: 60px;
+}
+
+.section__title {
+  margin-bottom: 40px;
+}
+
+.section__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 20px;
+}
+
+.section__article {
+  max-width: 880px;
+  padding-top: 60px;
+  padding-left:  40px;
+  padding-right: 374px;
+  padding-bottom: 50px;
+  background-color: var(--light-grey);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: 100% bottom;
+  border-radius: 30px;
+  box-sizing: border-box;
+}
+
+.article--1 {
+  background-image: url(../../images/Graphics@2x.webp);
+}
+
+.article--2 {
+  background-image: url(../../images/removalai_preview@2x.webp);
+}
+
+.article--3 {
+  background-image: url(../../images/removalai_preview_2@2x.webp);
+}
+
+.article--4 {
+  background-image: url(../../images/focus-notebook-used-by-engineers-server-hub-blurry@2x.webp);
+}
+
+.article__title {
+  display: flex;
+  justify-content: space-between;
+  max-width: 446px;
+  margin: 0;
+  margin-bottom: 20px;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.article__title::after {
+  content: "";
+  flex-shrink: 0;
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  background-image: url(../../icons/star_2.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.article__text {
+  margin: 0;
+}

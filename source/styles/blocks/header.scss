@@ -1,5 +1,39 @@
 .header {
-  background-color: #663399;
-  color: #ffffff;
-  padding: 10px 15px;
+  padding-left: 70px;
+  padding-right: 30px;
+  padding-block: 6px;
+  background-color: var(--dark-grey);
+  color: var(--white);
+  border-end-start-radius: 30px;
+  border-end-end-radius: 30px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 251px;
+  height: 70px;
+}
+
+.nav__list {
+  display: flex;
+  gap: 60px;
+}
+
+.contacts__list {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav a:hover {
+  color: var(--grey2);
+}
+
+.nav a:active {
+  color: var(--orange-juice);
 }

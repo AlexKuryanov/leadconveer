@@ -1,0 +1,29 @@
+.footer {
+  padding-block: 80px;
+  color: var(--white);
+  background-color: var(--dark-grey);
+  border-start-start-radius: 30px;
+  border-start-end-radius: 30px;
+}
+
+.footer__menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__link {
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--grey);
+}
+
+.footer__link:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.footer__link:active {
+  color: var(--orange-juice);
+  text-decoration: underline;
+}

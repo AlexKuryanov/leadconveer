@@ -1,17 +1,118 @@
 <!DOCTYPE html>
 <html class="page" lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <title>Название проекта</title>
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="preload" href="#" type="font/woff2" as="font">
-    <link rel="stylesheet" href="styles/styles.css">
-    <script src="scripts/index.js" defer></script>
-  </head>
-  <body class="page__body">
-    <header class="header">Шапка</header>
-    <main>
-      <h1>Страница для старта</h1>
-    </main>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Название проекта</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script src="scripts/index.js" defer></script>
+</head>
+
+<body class="page__body">
+  <header class="header">
+    <nav class="nav">
+      <a class="logo">
+        <img src="images/logo@2x.webp" width="251" height="70" alt="logo">
+      </a>
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__list" href="">Как это работает</a></li>
+        <li class="nav__item"><a class="nav__list" href="">Цена</a></li>
+        <li class="nav__item"><a class="nav__list" href="">Отзывы</a></li>
+        <li class="nav__item"><a class="nav__list" href="">Контакты</a></li>
+      </ul>
+      <ul class="contacts__list">
+        <li class="contacts__item">
+          <a class="contacts__link" href="https://whatsapp.com" target="_blank">
+            <img src="images/whatsapp_icon.svg" width="40" height="40" alt="whatsapp icon">
+          </a>
+        </li>
+        <li class="contacts__item">
+          <a class="contacts__link" href="https://telegram.com" target="_blank">
+            <img src="images/telegram_icon.svg" width="40" height="40" alt="telegram icon">
+          </a>
+        </li>
+        <li class="contacts__item">
+          <a class="contacts__link" href="tel:+74951183282">+7 495 118-32-82</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main class="content">
+    <section class="section hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="page__title"><span class="accent">Лидогенерация</span> для&nbsp;бизнеса</h1>
+          <p class="section__text"><span>Покупайте только целевые лиды по фиксированной цене от 300 ₽</span><span><img
+                src="images/Money-Mouth-Face@2x.webp" width="72" height="72" alt="smile with money in mouth"></span></p>
+          <a class="btn section__btn" href="#">Выбрать пакет лидов</a>
+        </div>
+        <div class="hero__bg">
+          <img src="images/Mask-group@2x.webp" width="791" height="497"
+            alt="blonde young woman sitting outside working on laptop">
+        </div>
+        <ul class="advantages">
+          <li class="advantage">Лидогенерация в b2b</li>
+          <li class="advantage">Биржа лидов</li>
+          <li class="advantage">Сервис по Лидгену</li>
+          <li class="advantage">Лиды для производства</li>
+          <li class="advantage">Клиенты для бизнеса</li>
+          <li class="advantage">Определить телефон посетителя сайта</li>
+        </ul>
+      </div>
+    </section>
+    <section class="lids">
+      <div class="container">
+        <h2 class="section__title align--center">Завалим ваш отдел продаж <span class="accent">целевыми Лидами</span>
+        </h2>
+        <div class="section__content">
+          <article class="section__article article--1">
+            <h3 class="article__title">Оплата за результат</h3>
+            <p class="article__text">Вы платите только за переданные
+              и получение вами целевые Лиды — их контактные данные (телефон,
+              Telegram, email)</p>
+          </article>
+          <article class="section__article article--2">
+            <h3 class="article__title">Качественные лиды</h3>
+            <p class="article__text">Все передаваемые вам Лиды — это потенциальные клиенты, которые искали ваш товар или
+              услугу</p>
+          </article>
+          <article class="section__article article--3">
+            <h3 class="article__title">Любой объём — на ваш выбор</h3>
+            <p class="article__text">Покупайте сколько контактов потенциальных клиентов в месяц — сколько требуется вам!
+            </p>
+          </article>
+          <article class="section__article article--4">
+            <h3 class="article__title">Комплекс технологий</h3>
+            <p class="article__text">После расчёта стоимости Лидов и оплаты выбранного пакета — вы получите уникальный
+              код для своего сайта, который позволит отслеживать контакты тех, кто не оставил заявку</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container align--center">
+      <p class="copyright">© 2025 Все права защищены. Технология «Лид Конвейер» - лидогенерация для бизнеса.</p>
+      <p class="details">ООО «ДС-ГРУПП» ИНН 7801355174 ОГРН 1187847129425</p>
+      <ul class="footer__menu">
+        <li class="footer__item"><a class="footer__link" href="">Блог |</a></li>
+        <li class="footer__item"><a class="footer__link" href=""> &nbsp;Договор-оферта |</a></li>
+        <li class="footer__item"><a class="footer__link" href=""> &nbsp;Политика конфиденциальности |</a></li>
+        <li class="footer__item"><a class="footer__link" href=""> &nbsp;Соглашение об обработке данных |</a></li>
+        <li class="footer__item"><a class="footer__link" href=""> &nbsp;Вход в личный кабинет</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
 </html>
